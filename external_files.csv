@@ -730,6 +730,7 @@ games/mame/mushisam.zip,https://archive.org/download/evac_20260901/evac/mushisam
 games/mame/mushitam.zip,https://archive.org/download/evac_20260901/evac/mushitam.zip,32511599,8d96dd36a64ba9db456e55d13b6675f9,Cv1000,overwrite:false
 games/mame/pinkswts.zip,https://archive.org/download/evac_20260901/evac/pinkswts.zip,151324523,21ad91608c6b51bcc94e5a4ef446bfe9,Cv1000,overwrite:false
 games/mame/pinkswtsrf.zip,https://archive.org/download/evac_20260901/evac/pinkswtsrf.zip,694446,308d565ef620793a7eba8fc9b57c0039,Cv1000,overwrite:false
+games/mame/futari15kdl.zip,https://archive.org/download/insert_coin_mame/futari15kdl.zip,52213930,c6d8d3a5716cc67383ecc4530b7a6107,Cv1000,overwrite:false
 games/mame/ddpdojblue.zip,https://archive.org/download/OngoFiles/mame/ddpdojblue.zip,6532234,2cc76de47c74fb413932c00db7157db0,,overwrite:false
 games/mame/rshark.zip,https://archive.org/download/OngoFiles/mame-rshark/rshark.zip,2695123,dcf81fcc20120af5f8791cb1004d4fe1,Rshark,overwrite:false
 games/mame/superx.zip,https://archive.org/download/OngoFiles/mame-rshark/superx.zip,1894376,c3569647c8889692e888c93f3f56588d,Rshark,overwrite:false
@@ -1161,3 +1162,6 @@ games/LetsTVClassic/taitons2.zip,https://archive.org/download/mame-roms-merged_/
 games/mame/shangha3.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/shangha3.zip,2909724,d4a84c0e865e535f913c020918771f91,,overwrite:false
 games/mame/heberpop.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29%20%28v0.285%20to%20v0.287%29%20-%20Update/heberpop.zip,1486316,1f559cf6c3f65e994e5890bf04caa906,,overwrite:false
 games/mame/blocken.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29%20%28v0.285%20to%20v0.287%29%20-%20Update/blocken.zip,1041842,ea4b0a2c8fb726be3b248a87f72e38f2,,overwrite:false
+games/mame/dblaxle.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dblaxle.zip,7758369,2da28bb581bca4ebc01286e7c7f98933,,overwrite:false
+games/mame/dragngun.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dragngun.zip,23537597,067e4f519ce4a5da2cbf03c704d00dc4,,overwrite:false
+games/mame/lockload.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/lockload.zip,16513822,4ee887077e34b51374e68d5894ef5b8a,,overwrite:false
