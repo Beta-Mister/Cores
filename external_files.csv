@@ -1,8 +1,6 @@
-﻿Path,URL,Size in bytes,MD5 Hash,Filter Terms (optional),Overwrite (optional)
+Path,URL,Size in bytes,MD5 Hash,Filter Terms (optional),Overwrite (optional)
 games/kinst/kinst.img,https://archive.org/download/OngoFiles/KillerInstinct/kinst.img,131076608,6d4c2f152c9a18ab3a9b05b8804306a8,Killer Instinct,overwrite:false
 games/kinst2/kinst2.img,https://archive.org/download/OngoFiles/KillerInstinct/kinst2.img,457673216,2563b089b316f2c8636d78af661ac656,Killer Instinct,overwrite:false
-games/mame/kinst.zip,https://archive.org/download/OngoFiles/KillerInstinct/kinst.zip,5843251,4bb48f2ea2091e45b6f14cf3689b7986,Killer Instinct,overwrite:false
-games/mame/kinst2.zip,https://archive.org/download/OngoFiles/KillerInstinct/kinst2.zip,7479079,d20251e2d55f397d210199a632286c65,Killer Instinct,overwrite:false
 games/mame/appoooh.zip,https://archive.org/download/OngoFiles/mame/appoooh.zip,121145,d824adf438535a00ef4850e90bf6df1f,,overwrite:false
 games/mame/armwrest.zip,https://archive.org/download/OngoFiles/mame/armwrest.zip,149347,9c823f6ab6fc9ce4279a80c956686a70,,overwrite:false
 games/mame/asterix.zip,https://archive.org/download/OngoFiles/mame/asterix.zip,4205033,dc616e8ef001635b99ee90ed38501c8f,,overwrite:false
@@ -164,7 +162,6 @@ games/mame/altair.zip,https://archive.org/download/OngoFiles/mame-jlrh/altair.zi
 games/mame/altair2.zip,https://archive.org/download/OngoFiles/mame-jlrh/altair2.zip,9738,3d704c9fd27daaaa4f5d8555da14a805,Jlrh,overwrite:false
 games/mame/ambush.zip,https://archive.org/download/OngoFiles/mame-jlrh/ambush.zip,69855,2a9c508177669b4521aba007dfc8c98d,Jlrh,overwrite:false
 games/mame/bbusters.zip,https://archive.org/download/OngoFiles/mame-jlrh/bbusters.zip,2693126,d13abce8e1c03528caf5aa3b0bf8b327,Jlrh,overwrite:false
-games/mame/blswhstl.zip,https://archive.org/download/OngoFiles/mame-jlrh/blswhstl.zip,2037057,4886479b2f403b4a293f961da8aba310,Jlrh,overwrite:false
 games/mame/chqflag.zip,https://archive.org/download/OngoFiles/mame-jlrh/chqflag.zip,1364504,e2c11da487f02c4b7aa8347fe8107bd4,Jlrh,overwrite:false
 games/mame/crzrally.zip,https://archive.org/download/OngoFiles/mame-jlrh/crzrally.zip,185252,99d6ce69562dd8361b4d3b59455498df,Jlrh,overwrite:false
 games/mame/deadang.zip,https://archive.org/download/OngoFiles/mame-jlrh/deadang.zip,1108861,d0a45731aaa6075b208b24130ae701d8,Jlrh,overwrite:false
@@ -176,7 +173,6 @@ games/mame/gwar.zip,https://archive.org/download/OngoFiles/mame-jlrh/gwar.zip,65
 games/mame/hamboy.zip,https://archive.org/download/OngoFiles/mame-jlrh/hamboy.zip,485155,7c3759be898e26e84c4c41c8ccef761e,Jlrh,overwrite:false
 games/mame/holeland.zip,https://archive.org/download/OngoFiles/mame-jlrh/holeland.zip,84141,6254a041f36e9f3314bde7b79a39e1f4,Jlrh,overwrite:false
 games/mame/hotchase.zip,https://archive.org/download/OngoFiles/mame-jlrh/hotchase.zip,4570073,64716bed613f057f6b31d745f4fbe206,Jlrh,overwrite:false
-games/mame/konamigt.zip,https://archive.org/download/OngoFiles/mame-jlrh/konamigt.zip,178595,7f7c664f5f1124ea9c06d9d7ae84702b,Jlrh,overwrite:false
 games/mame/littlerb.zip,https://archive.org/download/OngoFiles/mame-jlrh/littlerb.zip,1520066,a9710b0b1d9cd8a32dd49728ab07f765,Jlrh,overwrite:false
 games/mame/mechatt.zip,https://archive.org/download/OngoFiles/mame-jlrh/mechatt.zip,2301014,47004a8243649bd36355fd67f5db1dc0,Jlrh,overwrite:false
 games/mame/megaphx.zip,https://archive.org/download/OngoFiles/mame-jlrh/megaphx.zip,444748,10598478b92d91b3d9eb30c9fcc67109,Jlrh,overwrite:false
@@ -235,21 +231,14 @@ games/mame/tokkae.zip,https://archive.org/download/OngoFiles/mame-konamigx/tokka
 games/mame/vsnetscr.zip,https://archive.org/download/OngoFiles/mame-konamigx/vsnetscr.zip,17690672,56fbbdf096289fd5fc8e3c785d310d9f,KonamiGx,overwrite:false
 games/mame/winspike.zip,https://archive.org/download/OngoFiles/mame-konamigx/winspike.zip,11936749,d964cdfb39fff2856ef6ff34939e665c,KonamiGx,overwrite:false
 games/mame/64street.zip,https://archive.org/download/OngoFiles/mame-kuzecores/64street.zip,1512693,5adc0dd3201a0408fe748343dfec8166,Kuze,overwrite:false
-games/mame/acrobatm.zip,https://archive.org/download/OngoFiles/mame-kuzecores/acrobatm.zip,2178082,a1b03e77dda773dd5e10a39e73abe5a9,Kuze,overwrite:false
-games/mame/airattck.zip,https://archive.org/download/OngoFiles/mame-kuzecores/airattck.zip,1114452,cd9b4ea670b54245af903294392f3da0,Kuze,overwrite:false
-games/mame/arcadian.zip,https://archive.org/download/OngoFiles/mame-kuzecores/arcadian.zip,6765435,5d8720bd721a37d9f5dca2919884211c,Kuze,overwrite:false
 games/mame/assault.zip,https://archive.org/download/OngoFiles/mame-kuzecores/assault.zip,1248722,1a1eb858d21101b310cb91e88f7aa759,Kuze,overwrite:false
 games/mame/bigstrik.zip,https://archive.org/download/OngoFiles/mame-kuzecores/bigstrik.zip,3826518,11832b4c3cbb9eb1748c145ddeba9135,Kuze,overwrite:false
-games/mame/bioship.zip,https://archive.org/download/OngoFiles/mame-kuzecores/bioship.zip,1456059,88a1325f7bb123f83742c711d8d9102a,Kuze,overwrite:false
-games/mame/bjtwin.zip,https://archive.org/download/OngoFiles/mame-kuzecores/bjtwin.zip,5518505,1fa4a4e9bc7a36491167d85cdcf56c6d,Kuze,overwrite:false
 games/mame/bubbletr.zip,https://archive.org/download/OngoFiles/mame-kuzecores/bubbletr.zip,1001866,b612bc2ed8322ccc146c8b6698479231,Kuze,overwrite:false
-games/mame/bubl2000.zip,https://archive.org/download/OngoFiles/mame-kuzecores/bubl2000.zip,8060974,938044b103f8eeb0be5d33ee1ca00b75,Kuze,overwrite:false
 games/mame/burnforc.zip,https://archive.org/download/OngoFiles/mame-kuzecores/burnforc.zip,1888272,9caefd1b27b4b2365e44880aa444b164,Kuze,overwrite:false
 games/mame/chimerab.zip,https://archive.org/download/OngoFiles/mame-kuzecores/chimerab.zip,1313183,9b18a93ee494dc6febeeb7cbe6924b8e,Kuze,overwrite:false
 games/mame/cosmogng.zip,https://archive.org/download/OngoFiles/mame-kuzecores/cosmogng.zip,2840436,04dfc92ec2845ed253fae09956aba9c0,Kuze,overwrite:false
 games/mame/cybattlr.zip,https://archive.org/download/OngoFiles/mame-kuzecores/cybattlr.zip,1269011,a2daa87aa2baa0511f3419cff931ee2c,Kuze,overwrite:false
 games/mame/dirtfoxj.zip,https://archive.org/download/OngoFiles/mame-kuzecores/dirtfoxj.zip,1726344,e306eb8596728091f6502eb315e4145c,Kuze,overwrite:false
-games/mame/dolmen.zip,https://archive.org/download/OngoFiles/mame-kuzecores/dolmen.zip,953455,5fcb3c854bc79d3fde9bc1b16ced3d4c,Kuze,overwrite:false
 games/mame/dsaber.zip,https://archive.org/download/OngoFiles/mame-kuzecores/dsaber.zip,2181904,b92b3494968fde5babcb59a541f81297,Kuze,overwrite:false
 games/mame/finalap2.zip,https://archive.org/download/OngoFiles/mame-kuzecores/finalap2.zip,2274570,97ae030afae3b5f6b9a09048fae5bcc3,Kuze,overwrite:false
 games/mame/finalap3.zip,https://archive.org/download/OngoFiles/mame-kuzecores/finalap3.zip,2684437,e4987eb58f0e25c8f72dcc07cfb6d054,Kuze,overwrite:false
@@ -258,52 +247,30 @@ games/mame/finehour.zip,https://archive.org/download/OngoFiles/mame-kuzecores/fi
 games/mame/fourtrax.zip,https://archive.org/download/OngoFiles/mame-kuzecores/fourtrax.zip,2181648,2aca8d78c2a94dc4979313cb1288f980,Kuze,overwrite:false
 games/mame/ginganin.zip,https://archive.org/download/OngoFiles/mame-kuzecores/ginganin.zip,424475,c97a4d8032d425bb88d00e2ef74bf61b,Kuze,overwrite:false
 games/mame/gollygho.zip,https://archive.org/download/OngoFiles/mame-kuzecores/gollygho.zip,696523,49f7d27e6893d3e6fd3391454ccbe9af,Kuze,overwrite:false
-games/mame/grdnstrm.zip,https://archive.org/download/OngoFiles/mame-kuzecores/grdnstrm.zip,6118736,a97dab36bd064292217e070dc19e26a3,Kuze,overwrite:false
-games/mame/gunnail.zip,https://archive.org/download/OngoFiles/mame-kuzecores/gunnail.zip,3332732,9917e0ff3c0f6ba075ea86dc03b8d169,Kuze,overwrite:false
-games/mame/hachamf.zip,https://archive.org/download/OngoFiles/mame-kuzecores/hachamf.zip,2662604,d94fd7b0a2a3bb1904dd93ea66d50e27,Kuze,overwrite:false
 games/mame/hayaosi1.zip,https://archive.org/download/OngoFiles/mame-kuzecores/hayaosi1.zip,1243888,e3a3375678c7d5a21c1bf94efa671e4b,Kuze,overwrite:false
 games/mame/kyukaidk.zip,https://archive.org/download/OngoFiles/mame-kuzecores/kyukaidk.zip,1695784,777606bc47b1995c20de7062490ffa58,Kuze,overwrite:false
 games/mame/lomakai.zip,https://archive.org/download/OngoFiles/mame-kuzecores/lomakai.zip,346117,3da3f7906dcf4e71326cf496d9348730,Kuze,overwrite:false
 games/mame/luckywld.zip,https://archive.org/download/OngoFiles/mame-kuzecores/luckywld.zip,3414075,c5dc9d3344c18a42b8da457a36a5ae28,Kuze,overwrite:false
-games/mame/macross.zip,https://archive.org/download/OngoFiles/mame-kuzecores/macross.zip,4983748,9686eb719e422ce50dbc073a9854defc,Kuze,overwrite:false
-games/mame/macross2.zip,https://archive.org/download/OngoFiles/mame-kuzecores/macross2.zip,3996994,4ad0a84b21455db7cbaf7fbdc1c059b0,Kuze,overwrite:false
 games/mame/macrossp.zip,https://archive.org/download/OngoFiles/mame-kuzecores/macrossp.zip,16024981,840e30b4876afa8521246b1a76b1c3bc,Kuze,overwrite:false
-games/mame/mangchi.zip,https://archive.org/download/OngoFiles/mame-kuzecores/mangchi.zip,506165,d0476937f70d34b131fec7268130b602,Kuze,overwrite:false
-games/mame/manybloc.zip,https://archive.org/download/OngoFiles/mame-kuzecores/manybloc.zip,569634,87eb55795e4a6602b4a211965a1cfaf0,Kuze,overwrite:false
 games/mame/marvland.zip,https://archive.org/download/OngoFiles/mame-kuzecores/marvland.zip,1446674,963a61cea4d6cbb788fb765ea8bb238d,Kuze,overwrite:false
 games/mame/metlhawk.zip,https://archive.org/download/OngoFiles/mame-kuzecores/metlhawk.zip,2107691,677d44d8e1189f1918cf304413576bee,Kuze,overwrite:false
 games/mame/mirninja.zip,https://archive.org/download/OngoFiles/mame-kuzecores/mirninja.zip,1613159,025748d2b99997c07da589a61b2b24e0,Kuze,overwrite:false
-games/mame/mustang.zip,https://archive.org/download/OngoFiles/mame-kuzecores/mustang.zip,2093054,84f446c3c0e14c9038affe5e81080477,Kuze,overwrite:false
 games/mame/namcoc65.zip,https://archive.org/download/OngoFiles/mame-kuzecores/namcoc65.zip,2163,a1037fce8b20a128d87e016ed1655704,Kuze,overwrite:false
 games/mame/namcoc68.zip,https://archive.org/download/OngoFiles/mame-kuzecores/namcoc68.zip,1721,d9541eb18c6c861435d6683f75b2d25c,Kuze,overwrite:false
-games/mame/nouryoku.zip,https://archive.org/download/OngoFiles/mame-kuzecores/nouryoku.zip,5339564,90212341161308b914183288a57eef19,Kuze,overwrite:false
 games/mame/ordyne.zip,https://archive.org/download/OngoFiles/mame-kuzecores/ordyne.zip,1423893,0dee7110620c84d64c8180b52beb1b20,Kuze,overwrite:false
 games/mame/peekaboo.zip,https://archive.org/download/OngoFiles/mame-kuzecores/peekaboo.zip,1407775,22c47dc19cb1aafca9ed4120f39c8939,Kuze,overwrite:false
 games/mame/phelios.zip,https://archive.org/download/OngoFiles/mame-kuzecores/phelios.zip,1613036,c696a10ddb980fe780637ce55b9fd6e2,Kuze,overwrite:false
-games/mame/popspops.zip,https://archive.org/download/OngoFiles/mame-kuzecores/popspops.zip,1926408,38112904e914ff6c40e30cb61bac667e,Kuze,overwrite:false
-games/mame/powerins.zip,https://archive.org/download/OngoFiles/mame-kuzecores/powerins.zip,22322731,657eab6d2a310b1912bcb80af3319f9e,Kuze,overwrite:false
-games/mame/puzlwrld.zip,https://archive.org/download/OngoFiles/mame-kuzecores/puzlwrld.zip,600691,64ba266f7b89e379a5d140e982526251,Kuze,overwrite:false
 games/mame/quizmoon.zip,https://archive.org/download/OngoFiles/mame-kuzecores/quizmoon.zip,23097005,4e4372360aeb2450ed076e5e589bf7c0,Kuze,overwrite:false
 games/mame/rthun2.zip,https://archive.org/download/OngoFiles/mame-kuzecores/rthun2.zip,2073294,752b5284bccd85baa60cde7df5eaf8ac,Kuze,overwrite:false
-games/mame/sabotenb.zip,https://archive.org/download/OngoFiles/mame-kuzecores/sabotenb.zip,4163102,455b751e869fef1927277700d09aaa05,Kuze,overwrite:false
 games/mame/sandscrp.zip,https://archive.org/download/OngoFiles/mame-kuzecores/sandscrp.zip,1771401,1507f9280ab7d869f63e61e2206bc879,Kuze,overwrite:false
 games/mame/sgunner.zip,https://archive.org/download/OngoFiles/mame-kuzecores/sgunner.zip,2151257,b1a01f3ebed20f2f5c043ca9775a31d0,Kuze,overwrite:false
 games/mame/sgunner2.zip,https://archive.org/download/OngoFiles/mame-kuzecores/sgunner2.zip,2980041,22e50349aced600f556d24d9030fcad4,Kuze,overwrite:false
-games/mame/spec2k.zip,https://archive.org/download/OngoFiles/mame-kuzecores/spec2k.zip,7880950,0bc287196f302c01ef40c4f515e93005,Kuze,overwrite:false
-games/mame/ssmissin.zip,https://archive.org/download/OngoFiles/mame-kuzecores/ssmissin.zip,1032359,cc449c1d3e1f4d7952a559bcf68c66f7,Kuze,overwrite:false
-games/mame/stagger1.zip,https://archive.org/download/OngoFiles/mame-kuzecores/stagger1.zip,5400036,da77e06dfeaa60ce164a206be55cfb36,Kuze,overwrite:false
-games/mame/strahl.zip,https://archive.org/download/OngoFiles/mame-kuzecores/strahl.zip,1970436,2aaa40e97d0956a54edb9bb372ffd058,Kuze,overwrite:false
 games/mame/suzuk8h2.zip,https://archive.org/download/OngoFiles/mame-kuzecores/suzuk8h2.zip,3605467,e38c58b0a1a8cbdf5d94c50520fc8d53,Kuze,overwrite:false
 games/mame/suzuka8h.zip,https://archive.org/download/OngoFiles/mame-kuzecores/suzuka8h.zip,2438327,2a9c84a48d9c16e69fa65406c2b984dd,Kuze,overwrite:false
 games/mame/sws.zip,https://archive.org/download/OngoFiles/mame-kuzecores/sws.zip,1626871,f7d8e56a4c437be14c0e1c9e6f764c18,Kuze,overwrite:false
 games/mame/sws92.zip,https://archive.org/download/OngoFiles/mame-kuzecores/sws92.zip,2078712,ad61491aea5194aa4df1a534b0ac96c8,Kuze,overwrite:false
 games/mame/sws93.zip,https://archive.org/download/OngoFiles/mame-kuzecores/sws93.zip,2010159,0fe75a23350f33c69c60bda64e8790e1,Kuze,overwrite:false
-games/mame/tdragon2.zip,https://archive.org/download/OngoFiles/mame-kuzecores/tdragon2.zip,7010483,08a1be8477e66898dc36db8416405280,Kuze,overwrite:false
-games/mame/tharrier.zip,https://archive.org/download/OngoFiles/mame-kuzecores/tharrier.zip,2620601,fa07e0daec8bd1330a9a07f0cf4d9086,Kuze,overwrite:false
-games/mame/tomagic.zip,https://archive.org/download/OngoFiles/mame-kuzecores/tomagic.zip,768569,1bdbf74dfd325e2c5560e7bcb834e639,Kuze,overwrite:false
-games/mame/twinactn.zip,https://archive.org/download/OngoFiles/mame-kuzecores/twinactn.zip,754338,0e9fa55a94ff77990c0262c9a36e414e,Kuze,overwrite:false
 games/mame/valkyrie.zip,https://archive.org/download/OngoFiles/mame-kuzecores/valkyrie.zip,1571621,e918efc2ffbe178c95321154512482b6,Kuze,overwrite:false
-games/mame/vandyke.zip,https://archive.org/download/OngoFiles/mame-kuzecores/vandyke.zip,2630301,eb22d68ba816cc7c2559cf00cd609211,Kuze,overwrite:false
 games/mame/archrivl.zip,https://archive.org/download/OngoFiles/mame-mcr68/archrivl.zip,572150,94b39fc17d51efe1f25cc407d19831af,Mcr68,overwrite:false
 games/mame/blasted.zip,https://archive.org/download/OngoFiles/mame-mcr68/blasted.zip,882570,1cb6c3b1b7543809df0438a89277a16d,Mcr68,overwrite:false
 games/mame/pigskin.zip,https://archive.org/download/OngoFiles/mame-mcr68/pigskin.zip,831104,3084f077075c7f0f3534fd07ec7a356b,Mcr68,overwrite:false
@@ -896,7 +863,6 @@ games/mame/pitfight.zip,https://archive.org/download/mame-roms-merged_/MAME%20RO
 games/mame/plgirls.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29%20%28v0.288%20to%20v0.289%29%20-%20Update/plgirls.zip,436521,dba6c1245ab84db73b7d1f38d611629c,,overwrite:false
 games/mame/plgirls2.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29%20%28v0.288%20to%20v0.289%29%20-%20Update/plgirls2.zip,908904,166af7a94a3a2b0865738f9c6f2b6570,,overwrite:false
 games/mame/plotting.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29%20%28v0.283%20to%20v0.284%29%20-%20Update/plotting.zip,238746,7f0a43d8665c46e70ba9ce7db1a4ad73,,overwrite:false
-games/mame/plumppop.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/plumppop.zip,223700,194966eacbb14d40a5fab1d2dace88b9,,overwrite:false
 games/mame/poitto.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29%20%28v0.281%20to%20v0.282%29%20-%20Update/poitto.zip,1154842,c910fee47df99348840f229760aeaccb,,overwrite:false
 games/mame/powyak96.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29%20%28v0.285%20to%20v0.287%29%20-%20Update/powyak96.zip,266,b0c8d09dafe199234f29b28a3bcc7c31,,overwrite:false
 games/mame/primrag2.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/primrag2.zip,576439,1933007a81ef52654f7ff4f957f653e0,,overwrite:false
@@ -1165,3 +1131,4 @@ games/mame/blocken.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROM
 games/mame/dblaxle.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dblaxle.zip,7758369,2da28bb581bca4ebc01286e7c7f98933,,overwrite:false
 games/mame/dragngun.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dragngun.zip,23537597,067e4f519ce4a5da2cbf03c704d00dc4,,overwrite:false
 games/mame/lockload.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/lockload.zip,16513822,4ee887077e34b51374e68d5894ef5b8a,,overwrite:false
+games/mame/mugsmash.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mugsmash.zip,1712571,324b2331528667cdf8e37a5dc06af58c,,overwrite:false
