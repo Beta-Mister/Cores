@@ -1,6 +1,7 @@
 Path,URL,Size in bytes,MD5 Hash,Filter Terms (optional),Overwrite (optional)
 games/kinst/kinst.img,https://archive.org/download/OngoFiles/KillerInstinct/kinst.img,131076608,6d4c2f152c9a18ab3a9b05b8804306a8,Killer Instinct,overwrite:false
 games/kinst2/kinst2.img,https://archive.org/download/OngoFiles/KillerInstinct/kinst2.img,457673216,2563b089b316f2c8636d78af661ac656,Killer Instinct,overwrite:false
+games/hbmame/ki-rom.zip,https://archive.org/download/OngoFiles/KillerInstinct/ki-rom.zip,5345708,4059c80aa905ca4714d6ec07cea9f3fc,Killer Instinct,overwrite:false
 games/mame/appoooh.zip,https://archive.org/download/OngoFiles/mame/appoooh.zip,121145,d824adf438535a00ef4850e90bf6df1f,,overwrite:false
 games/mame/armwrest.zip,https://archive.org/download/OngoFiles/mame/armwrest.zip,149347,9c823f6ab6fc9ce4279a80c956686a70,,overwrite:false
 games/mame/asterix.zip,https://archive.org/download/OngoFiles/mame/asterix.zip,4205033,dc616e8ef001635b99ee90ed38501c8f,,overwrite:false
