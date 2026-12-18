@@ -1129,3 +1129,12 @@ games/mame/dblaxle.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROM
 games/mame/dragngun.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dragngun.zip,23537597,067e4f519ce4a5da2cbf03c704d00dc4,,overwrite:false
 games/mame/lockload.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/lockload.zip,16513822,4ee887077e34b51374e68d5894ef5b8a,,overwrite:false
 games/mame/mugsmash.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mugsmash.zip,1712571,324b2331528667cdf8e37a5dc06af58c,,overwrite:false
+games/ikaruga/roms/ikaruga/ikaruga.zip,https://archive.org/download/naomiromset_mame0.218/ikaruga.zip,8310548,4f4dd941106c13075cde60d88b5183ab,Pinedra,overwrite:false
+games/ikaruga/roms/ikaruga/gdl-0010.chd,https://archive.org/download/naomiromset_mame0.218/ikaruga/gdl-0010.chd,34167090,e24d0cf2bcaf92b6def7a533e6a6252f,Pinedra,overwrite:false
+games/underdefeat/roms/undefeat/undefeat.zip,https://archive.org/download/naomiromset_mame0.218/undefeat.zip,8310702,21bd30952efd76b243d238900a3ede65,Pinedra,overwrite:false
+games/underdefeat/roms/undefeat/gdl-0035.chd,https://archive.org/download/naomiromset_mame0.218/undefeat/gdl-0035.chd,149967360,0ee289428afec2223d0b114f0506df59,Pinedra,overwrite:false
+games/mvc2/roms/mvsc2/mvsc2.zip,https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mvsc2.zip,84684640,d5cc98865f5984a5affbd5edaa32b07e,Pinedra,overwrite:false
+games/cvs2/roms/cvs2/cvs2.zip,https://archive.org/download/naomiromset_mame0.218/cvs2.zip,8310549,cbc7a0e4e0a7af4327511e86af2c15b8,Pinedra,overwrite:false
+games/cvs2/roms/cvs2/cvsgd.zip,https://archive.org/download/naomiromset_mame0.218/cvsgd.zip,8310549,80159ad088f3b219a9d60cceca4cd3c1,Pinedra,overwrite:false
+games/cvs2/roms/cvs2/gdl-0007a.chd,https://archive.org/download/naomiromset_mame0.218/cvs2/gdl-0007a.chd,156733374,e9e2895e76f03183fc49dfd0f3028b3d,Pinedra,overwrite:false
+games/cvs2/roms/cvs2/gdl-0008.chd,https://archive.org/download/naomiromset_mame0.218/cvs2/gdl-0008.chd,156736120,64b68ca54da926e68db0dcb0327381f9,Pinedra,overwrite:false
