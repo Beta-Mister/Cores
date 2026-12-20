@@ -1,6 +1,6 @@
 <misterromdescription>
 	<name>Espgaluda Arrange (ESP Ra.De. characters)</name>
-	<!-- espgalarrade.zip: the tool's `espgalarr build -esprade-chars` (J-B 5th as Black,
+	<!-- espgalarrade.zip: the tool's `espgalarr build --esprade-chars` (J-B 5th as Black,
 	     Irori as Chihiro; needs esprade.zip), written as out_rade/espgalarrade.zip -->
 	<setname>espgalarr</setname>
 	<rbf>IGSPGMPlus</rbf>
@@ -55,7 +55,7 @@
 		<part>07 00800000 00000000</part>
 		<part name="cave_b04801w064.u1" crc="a6b70de4"/>
 	</rom>
-	<!-- the Arrange soundtrack: the PS2's ADX streams (espgalarr build -bgm adx), placed by
+	<!-- the Arrange soundtrack: the PS2's ADX streams (espgalarr build --bgm adx), placed by
 	     Main_MiSTer straight into DDR3 for the core's stream player (rtl/adx_stream.sv) -->
 	<rom index="2" address="0x34000000" zip="espgalarrade.zip">
 		<part name="espgalarr_bgm.bin" crc="8d4dbf32"/>

@@ -12,7 +12,7 @@
     <platform>Konami Polygonet</platform>
 
     <!--
-      Flat image for the Polygonet core (target/mister/pn_mem.sv):
+      Flat image for the Polygonet core (rtl/pn_mem.sv):
 
         0x000000  0x200000  68EC020 program, 32-bit big-endian (ROM_LOAD32_BYTE: 305uaa04 is D31-24,
                             03 D23-16, 02 D15-8, 01 D7-0)

@@ -12,7 +12,7 @@
     <platform>Konami Polygonet</platform>
 
     <!--
-      Flat image for the Polygonet core (target/mister/pn_mem.sv); see the Polygonet Commanders
+      Flat image for the Polygonet core (rtl/pn_mem.sv); see the Polygonet Commanders
       MRA for the layout. Differences: gfx2 is 128 KB (padded to 256 KB), the PCM is two 2 MB ROMs.
     -->
     <rom index="0" zip="polynetw.zip" md5="None" address="0x32000000">
