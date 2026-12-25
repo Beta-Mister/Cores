@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Surf Planet (version 4.1)</name>
+	<setname>surfplnt</setname>
+	<rbf>SpeedupG3D</rbf>
+	<mameversion>0289</mameversion>
+	<year>1997</year>
+	<manufacturer>Gaelco (Atari license)</manufacturer>
+	<category>Sports</category>
+	<buttons names="-,-,-,-,Start,Coin,Test,Service,-" default="A,B,X,Y,Start,Select,L,R,-"/>
+	<romstruct>
+index 1: game number (00 Speed Up, 01 Surf Planet)
+index 0 (one layout for both games):
+0x0000000 68000 program 2 MB: ic5 (even bytes), ic11 (odd bytes), ic8 (even), ic13 (odd)
+0x0200000 TMS320C31 ROM bits 15-0, ic40
+0x0600000 TMS320C31 ROM bits 31-16, ic37
+0x0A00000 ADSP-2115 ROM ic18
+0x0E00000 textures ic7 ic9 ic12 ic15 (MAME region order)
+0x1E00000 texture mask ic19 ic20 ic21 ic22
+0x1E80000 TMS320C31 boot ROM (MCBL loader)
+	</romstruct>
+	<rom index="1">
+		<part>01 00</part>
+	</rom>
+	<rom index="0" zip="surfplnt.zip" md5="efa67981b4bab0c20c6d7aa84914d5b8">
+		<part crc="c96e0a18" name="pls_5.ic5"/>
+		<part crc="99211d2d" name="pls_11.ic11"/>
+		<part crc="aef9e1d0" name="pls_8.ic8"/>
+		<part crc="d9754369" name="pls_13.ic13"/>
+		<part crc="26877ad3" name="pls_ic40.ic40"/>
+		<part crc="75893062" name="pls_ic37.ic37"/>
+		<part crc="a1b64695" name="pls_ic18.ic18"/>
+		<part crc="04bd1605" name="pls_ic7.ic7"/>
+		<part crc="f4400160" name="pls_ic9.ic9"/>
+		<part crc="edc2e826" name="pls_ic12.ic12"/>
+		<part crc="b0f6b8da" name="pls_ic15.ic15"/>
+		<part crc="691bd7a7" name="pls_19.ic19"/>
+		<part crc="fb293318" name="pls_20.ic20"/>
+		<part crc="b80611fb" name="pls_21.ic21"/>
+		<part crc="ccf88f7e" name="pls_22.ic22"/>
+		<part crc="bddc2763" name="c31boot.bin"/>
+	</rom>
+	<nvram index="2" size="512"/>
+</misterromdescription>

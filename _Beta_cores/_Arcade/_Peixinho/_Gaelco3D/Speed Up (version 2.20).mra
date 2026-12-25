@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Speed Up (version 2.20)</name>
+	<setname>speedup</setname>
+	<rbf>SpeedupG3D</rbf>
+	<mameversion>0289</mameversion>
+	<year>1996</year>
+	<manufacturer>Gaelco</manufacturer>
+	<category>Driving</category>
+	<buttons names="Gas,Brake,Gear,View,Start,Coin,Test,Button 4,Button 5" default="A,B,X,Y,Start,Select,L,R,-"/>
+	<romstruct>
+index 1: game number (00 Speed Up, 01 Surf Planet)
+index 0 (one layout for both games, zeros where this game has no ROM):
+0x0000000 68000 program 2 MB: ic10 (even bytes), ic15 (odd bytes), 1 MB zeros
+0x0200000 TMS320C31 ROM bits 15-0, 4 MB: ic32, 2 MB zeros
+0x0600000 TMS320C31 ROM bits 31-16, 4 MB: ic33, 2 MB zeros
+0x0A00000 ADSP-2115 ROM ic25
+0x0E00000 textures ic12 ic14 ic11 ic13 (MAME region order)
+0x1E00000 texture mask 512 KB: ic35 ic34, 256 KB zeros
+0x1E80000 TMS320C31 boot ROM (MCBL loader)
+	</romstruct>
+	<rom index="1">
+		<part>00 00</part>
+	</rom>
+	<rom index="0" zip="speedup.zip" md5="bb332d8a4a5a74127c6f2edc8085cc51">
+		<part crc="ee781e64" name="sup_2.2_10.ic10"/>
+		<part crc="1b8ff9d2" name="sup_2.2_15.ic15"/>
+		<part repeat="1048576">00</part>
+		<part crc="aed151de" name="sup_ic32.ic32"/>
+		<part repeat="2097152">00</part>
+		<part crc="9be6ab7d" name="sup_ic33.ic33"/>
+		<part repeat="2097152">00</part>
+		<part crc="284c7cd1" name="sup_ic25.ic25"/>
+		<part crc="311f3247" name="sup_ic12.ic12"/>
+		<part crc="3ad3c089" name="sup_ic14.ic14"/>
+		<part crc="b993e65a" name="sup_ic11.ic11"/>
+		<part crc="ad00023c" name="sup_ic13.ic13"/>
+		<part crc="34737d1d" name="ic35.bin"/>
+		<part crc="e89e829b" name="ic34.bin"/>
+		<part repeat="262144">00</part>
+		<part crc="bddc2763" name="c31boot.bin"/>
+	</rom>
+	<nvram index="2" size="512"/>
+</misterromdescription>

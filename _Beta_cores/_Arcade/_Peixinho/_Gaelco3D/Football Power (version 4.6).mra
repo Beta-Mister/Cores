@@ -1,0 +1,61 @@
+<misterromdescription>
+	<name>Football Power (version 4.6)</name>
+	<setname>footbpow</setname>
+	<rbf>SpeedupG3D020</rbf>
+	<mameversion>0289</mameversion>
+	<year>1999</year>
+	<manufacturer>Gaelco</manufacturer>
+	<category>Sports</category>
+	<buttons names="Dribbling,Defense,-,-,Start,Coin,Test,Service,-" default="A,B,X,Y,Start,Select,L,R,-"/>
+	<remark>2 players. Ball controllers: left analog stick of each pad.</remark>
+	<romstruct>
+index 1: game number (00 Speed Up, 01 Surf Planet, 02 Radikal Bikers, 03 Football Power)
+index 0 (the Speed Up / Surf Planet layout; the 68EC020 program in the 68000 form):
+0x0000000 68EC020 program 2 MB, per 512 KB: bytes 2n / 2n+1 of each 256 KB half of the byte ROMs
+          ic7 (D31-24) / ic13 (D15-8), ic12 (D23-16) / ic19 (D7-0), then the same for the second halves
+0x0200000 TMS320C31 ROM bits 15-0, ic48 first 4 MB
+0x0600000 TMS320C31 ROM bits 31-16, ic42 first 4 MB
+0x0A00000 ADSP-2115 ROM ic23
+0x0E00000 textures ic8 ic10 ic15 ic17 (sheet rows 0-4095; MAME's rows 4096-8191 are empty)
+0x1E00000 texture mask ic24 ic25 ic26 ic27
+0x1E80000 TMS320C31 boot ROM (MCBL loader)
+0x1E84000 TMS320C31 ROM bits 15-0, ic48 second 4 MB
+0x2284000 TMS320C31 ROM bits 31-16, ic42 second 4 MB
+	</romstruct>
+	<rom index="1">
+		<part>03 00</part>
+	</rom>
+	<rom index="0" zip="footbpow.zip" md5="0a1537ad4403306c3ea210fdf9997d14">
+		<interleave output="16">
+			<part crc="0f4baf2e" name="p_ic7_2431_3c9c_28-2_27c040.ic7" length="0x40000" map="01"/>
+			<part crc="d5865820" name="p_ic13_0815_4ab5_28-2_27c040.ic13" length="0x40000" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part crc="a256a726" name="p_ic12_1623_f0fb_28-2_27c040.ic12" length="0x40000" map="01"/>
+			<part crc="48de8155" name="p_ic19_0007_54c5_28-2_wait_27c040.ic19" length="0x40000" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part crc="0f4baf2e" name="p_ic7_2431_3c9c_28-2_27c040.ic7" offset="0x40000" map="01"/>
+			<part crc="d5865820" name="p_ic13_0815_4ab5_28-2_27c040.ic13" offset="0x40000" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part crc="a256a726" name="p_ic12_1623_f0fb_28-2_27c040.ic12" offset="0x40000" map="01"/>
+			<part crc="48de8155" name="p_ic19_0007_54c5_28-2_wait_27c040.ic19" offset="0x40000" map="10"/>
+		</interleave>
+		<part crc="efddf5c1" name="fop_ic48.ic48" length="0x400000"/>
+		<part crc="8772e536" name="fop_ic42.ic42" length="0x400000"/>
+		<part crc="3c02f7c6" name="fop_ic23.ic23"/>
+		<part crc="eaff30ec" name="fop_ic8.ic8"/>
+		<part crc="536c822b" name="fop_ic10.ic10"/>
+		<part crc="c8903051" name="fop_ic15.ic15"/>
+		<part crc="559a38ae" name="fop_ic17.ic17"/>
+		<part crc="3214ae1b" name="fop_24.ic24"/>
+		<part crc="69a8734c" name="fop_25.ic25"/>
+		<part crc="b5877b68" name="fop_26.ic26"/>
+		<part crc="58309912" name="fop_27.ic27"/>
+		<part crc="bddc2763" name="c31boot.bin"/>
+		<part crc="efddf5c1" name="fop_ic48.ic48" offset="0x400000"/>
+		<part crc="8772e536" name="fop_ic42.ic42" offset="0x400000"/>
+	</rom>
+	<nvram index="2" size="512"/>
+</misterromdescription>

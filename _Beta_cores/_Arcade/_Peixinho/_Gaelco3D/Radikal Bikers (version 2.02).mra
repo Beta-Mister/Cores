@@ -1,0 +1,62 @@
+<misterromdescription>
+	<name>Radikal Bikers (version 2.02)</name>
+	<setname>radikalb</setname>
+	<rbf>SpeedupG3D020</rbf>
+	<mameversion>0289</mameversion>
+	<year>1998</year>
+	<manufacturer>Gaelco</manufacturer>
+	<category>Driving</category>
+	<buttons names="Accelerate,Brake,-,View,Start,Coin,Test,Service,-" default="A,B,X,Y,Start,Select,L,R,-"/>
+	<remark>Handlebar: wheel input (stick, paddle or spinner, as Speed Up). Stick up: handle up.</remark>
+	<romstruct>
+index 1: game number (00 Speed Up, 01 Surf Planet, 02 Radikal Bikers, 03 Football Power)
+index 0 (the Speed Up / Surf Planet layout; the 68EC020 program in the 68000 form):
+0x0000000 68EC020 program 2 MB, per 512 KB: bytes 2n / 2n+1 of each 256 KB half of the byte ROMs
+          ic6 (D31-24) / ic14 (D15-8), ic12 (D23-16) / ic19 (D7-0), then the same for the second halves
+0x0200000 TMS320C31 ROM bits 15-0, ic48
+0x0600000 TMS320C31 ROM bits 31-16, ic45
+0x0A00000 ADSP-2115 ROM ic23
+0x0E00000 textures, sheet rows 0-4095: ic8 ic10 ic15 ic17 (first 4 MB of each 8 MB quarter of MAME's region)
+0x1E00000 texture mask ic24 ic25 ic26 ic27
+0x1E80000 TMS320C31 boot ROM (MCBL loader)
+0x1E84000 textures, sheet rows 4096-8191: ic9 ic11 ic16 ic18 (68EC020 games)
+	</romstruct>
+	<rom index="1">
+		<part>02 00</part>
+	</rom>
+	<rom index="0" zip="radikalb.zip" md5="deb4717a8398a57510d24c06cc4f39d0">
+		<interleave output="16">
+			<part crc="ccac98c5" name="rab_6.ic6" length="0x40000" map="01"/>
+			<part crc="4a0ac8cb" name="rab_14.ic14" length="0x40000" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part crc="26199506" name="rab_12.ic12" length="0x40000" map="01"/>
+			<part crc="c2d4fcb2" name="rab_19.ic19" length="0x40000" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part crc="ccac98c5" name="rab_6.ic6" offset="0x40000" map="01"/>
+			<part crc="4a0ac8cb" name="rab_14.ic14" offset="0x40000" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part crc="26199506" name="rab_12.ic12" offset="0x40000" map="01"/>
+			<part crc="c2d4fcb2" name="rab_19.ic19" offset="0x40000" map="10"/>
+		</interleave>
+		<part crc="9c56a06a" name="rab_ic48.ic48"/>
+		<part crc="7e698584" name="rab_ic45.ic45"/>
+		<part crc="dcf52520" name="rab_ic23.ic23"/>
+		<part crc="4fbd4737" name="rab_ic8.ic8"/>
+		<part crc="870b0ce4" name="rab_ic10.ic10"/>
+		<part crc="edb9d409" name="rab_ic15.ic15"/>
+		<part crc="e120236b" name="rab_ic17.ic17"/>
+		<part crc="2984bc1d" name="rab_24.ic24"/>
+		<part crc="777758e3" name="rab_25.ic25"/>
+		<part crc="bd9c1b54" name="rab_26.ic26"/>
+		<part crc="bbcf6977" name="rab_27.ic27"/>
+		<part crc="bddc2763" name="c31boot.bin"/>
+		<part crc="9e3e038d" name="rab_ic9.ic9"/>
+		<part crc="75672271" name="rab_ic11.ic11"/>
+		<part crc="9d595e46" name="rab_ic16.ic16"/>
+		<part crc="3084bc49" name="rab_ic18.ic18"/>
+	</rom>
+	<nvram index="2" size="512"/>
+</misterromdescription>
